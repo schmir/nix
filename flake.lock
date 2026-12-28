@@ -195,11 +195,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797826184,
-        "narHash": "sha256-F3Q/AtsAfCZYh64tM68Z9QYr+jjX+nSj7g2GjlFd0eo=",
+        "lastModified": 1798434492,
+        "narHash": "sha256-A9vMSKKByiVxMSOTF5G2j41/QRfhVa3Vaa6WtvkOmMc=",
         "owner": "LnL7",
         "repo": "nix-darwin",
-        "rev": "b5cf18e386c429d26c9e53d47b03da68cf2121a0",
+        "rev": "2f904fcb274fc2a2e3b297779c995e099ec3375e",
         "type": "github"
       },
       "original": {
@@ -278,16 +278,16 @@
     },
     "nixpkgs-stable_2": {
       "locked": {
-        "lastModified": 1794165970,
-        "narHash": "sha256-XuAV2cUwaod3Bt4XFVqiXz3v1w2ex16W6Sv4S7EWres=",
+        "lastModified": 1798352418,
+        "narHash": "sha256-HyxoX4B6qSi9OVwY6Pu7vbnonVWqjkEUvfUGelIZ3W8=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "ac588ef1c914865dad517b337ea0eb9694a4021c",
+        "rev": "6aa7b2cef3e53e8098d6f01a7dc8f54b350f4957",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.05",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -371,11 +371,11 @@
     "spork": {
       "flake": false,
       "locked": {
-        "lastModified": 1794624315,
-        "narHash": "sha256-2pzgNOmkHIjkORKwxOvUTWZeZaztME+XqALnSloYB0w=",
+        "lastModified": 1797941832,
+        "narHash": "sha256-58yBYqn++v0Dd57KdXoMWE4UP4QD9NT6ZFnGxNAAHdg=",
         "owner": "janet-lang",
         "repo": "spork",
-        "rev": "c55a6f242bee5d22e8d8448905ef2d166bdfa913",
+        "rev": "6771a2ddb9c631fa7098db7447cecbbfdc942ede",
         "type": "github"
       },
       "original": {
@@ -415,11 +415,11 @@
         "nixpkgs-stable": "nixpkgs-stable_2"
       },
       "locked": {
-        "lastModified": 1797856830,
-        "narHash": "sha256-F252FGz2SLboWG1sPcE9aOGvNaRwNz6ttLfanY/Pd5s=",
+        "lastModified": 1798457636,
+        "narHash": "sha256-Fw6AiIEMAxC1kTZ12imdOcx2jRyyKvOvUAceKcC5G9E=",
         "owner": "schmir",
         "repo": "sync-flake",
-        "rev": "d8598040073feb835d264e70ccdf02fa9516393a",
+        "rev": "59d70584d272f41a8e6c89b27f3b14672cf199af",
         "type": "github"
       },
       "original": {
